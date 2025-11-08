@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectUp | Chat</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="dark-theme">
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar dashboard-nav">
+    <h1 class="logo">ConnectUp</h1>
+    <div class="nav-buttons">
+      <button class="btn primary" onclick="goToDashboard()">Home</button>
+      <button class="btn login" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- ===== CHAT INTERFACE ===== -->
+  <section class="chat-container">
+    <!-- Sidebar -->
+    <div class="chat-sidebar">
+      <h2>Chats 💬</h2>
+      <ul class="chat-list" id="chatRooms">
+        <li class="active" data-room="general">General</li>
+        <li data-room="study">Study Buddies</li>
+        <li data-room="gaming">Gaming Room</li>
+        <li data-room="friends">New Friends</li>
+      </ul>
+    </div>
+
+    <!-- Main Chat Area -->
+    <div class="chat-main">
+      <div class="chat-header">
+        <h3 id="chatTitle">General Chat</h3>
+      </div>
+
+      <div class="chat-messages" id="chatMessages">
+        <div class="message received">
+          <p>Hey there 👋 Welcome to General Chat!</p>
+        </div>
+      </div>
+
+      <form class="chat-input" id="chatForm">
+        <input type="text" id="chatMessage" placeholder="Type your message..." required />
+        <button type="submit" class="btn primary small">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 ConnectUp — Chat. Connect. Grow.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

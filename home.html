@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConnectUp | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar dashboard-nav">
+    <h1 class="logo">ConnectUp</h1>
+    <div class="nav-buttons">
+      <button class="btn primary" onclick="window.location.href='profile.html'">Profile</button>
+      <button class="btn login" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- ====== MAIN DASHBOARD ====== -->
+  <section class="dashboard">
+    <div class="welcome">
+      <h2>Welcome back 👋</h2>
+      <p>Ready to connect with your friends and peers?</p>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <h3>💬 Chat</h3>
+        <p>Start a conversation with people who share your interests.</p>
+        <button class="btn primary small" onclick="window.location.href='chat.html'">Open Chat</button>
+      </div>
+
+      <div class="feature-card">
+        <h3>📹 Video Call</h3>
+        <p>Instantly connect over video with your matches or classmates.</p>
+        <button class="btn primary small" onclick="window.location.href='video.html'">Start Call</button>
+      </div>
+
+      <div class="feature-card">
+        <h3>🌐 Explore</h3>
+        <p>Discover new friends, hobbies, and study groups within IIT Ropar.</p>
+        <button class="btn primary" onclick="window.location.href='explore.html'">Explore</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 ConnectUp — Built for IIT Ropar Students
+  </footer>
+
+  <script>
+    // Redirect to profile
+    function goToProfile() {
+      alert("Profile page coming soon!");
+    }
+
+    // Logout
+    function logout() {
+      alert("You have been logged out.");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

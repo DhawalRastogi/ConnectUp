@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectUp | IIT Ropar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header class="hero">
+    <nav class="navbar">
+      <h1 class="logo">ConnectUp</h1>
+      <div class="nav-buttons">
+        <button class="btn login" onclick="goToLogin()">Log In</button>
+        <button class="btn signup" onclick="goToSignup()">Sign Up</button>
+      </div>
+    </nav>
+
+    <!-- HERO CONTENT -->
+    <div class="hero-content">
+      <div class="hero-text">
+        <h2>Swipe. Match. Connect.</h2>
+        <p>Meet new friends at <b>IIT Ropar</b> who share your interests and goals.</p>
+
+        <div class="cta">
+          <!-- Add your call-to-action buttons here -->
+          <button class="btn primary" onclick="goToSignup()">Get Started</button>
+          <button class="btn login" onclick="goToLogin()">Log In</button>
+        </div>
+      </div>
+
+      <!-- Monitor showing signup.html -->
+      <div class="monitor">
+        <div class="monitor-screen">
+          <iframe src="signup.html" frameborder="0" class="site-preview"></iframe>
+          <div class="screen-overlay">
+            <h3>ConnectUp Preview</h3>
+            <p>Explore your signup interface live inside the screen.</p>
+            <button class="btn login small" onclick="goToSignup()">Try it Live</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    © 2025 ConnectUp | Made with ❤️ at IIT Ropar
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

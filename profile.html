@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectUp | Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar dashboard-nav">
+    <h1 class="logo">ConnectUp</h1>
+    <div class="nav-buttons">
+      <button class="btn primary" onclick="goToDashboard()">Home</button>
+      <button class="btn login" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- ===== PROFILE SECTION ===== -->
+  <section class="profile-section">
+    <div class="profile-card">
+      <!-- Profile Picture -->
+      <div class="profile-pic-container">
+        <img id="profilePic" src="https://i.ibb.co/xhFmnm8/default-avatar.png" alt="Profile Picture" />
+        <input type="file" id="uploadPic" accept="image/*" />
+      </div>
+
+      <!-- User Info -->
+      <h2 id="profileName">User</h2>
+      <p id="profileEmail">user@example.com</p>
+
+      <div class="profile-info">
+        <label>About You</label>
+        <textarea id="profileBio" placeholder="Write something about yourself..."></textarea>
+
+        <label>College</label>
+        <input type="text" id="profileCollege" placeholder="IIT Ropar" />
+
+        <button class="btn primary full" id="saveProfile">Save Profile</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 ConnectUp — Built with ❤️ at IIT Ropar
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

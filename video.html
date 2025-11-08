@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectUp | Video Call</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar dashboard-nav">
+    <h1 class="logo">ConnectUp</h1>
+    <div class="nav-buttons">
+      <button class="btn primary" onclick="goToDashboard()">Home</button>
+      <button class="btn login" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- ===== VIDEO CALL SECTION ===== -->
+  <section class="video-call">
+    <!-- Remote video (friend) -->
+    <div class="video-box remote">
+      <video id="remoteVideo" autoplay playsinline></video>
+      <div class="name-tag">👤 Friend</div>
+    </div>
+
+    <!-- Local video (self) -->
+    <div class="video-box local">
+      <video id="localVideo" autoplay muted playsinline></video>
+      <div class="name-tag">🧑 You</div>
+    </div>
+
+    <!-- Control bar -->
+    <div class="controls">
+      <button class="control-btn mic" id="toggleMic" title="Toggle Mic">🎤</button>
+      <button class="control-btn cam" id="toggleCam" title="Toggle Camera">📷</button>
+      <button class="control-btn end" id="endCall" title="End Call">❌</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 ConnectUp — Video Call Experience
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

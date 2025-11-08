@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectUp | Explore</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar dashboard-nav">
+    <h1 class="logo">ConnectUp</h1>
+    <div class="nav-buttons">
+      <button class="btn primary" onclick="goToDashboard()">Home</button>
+      <button class="btn login" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- ===== EXPLORE SECTION ===== -->
+  <section class="explore-section">
+    <h2>🌍 Explore ConnectUp</h2>
+    <p class="explore-sub">Find new friends, study partners, or gaming squads!</p>
+
+    <div class="explore-grid" id="exploreGrid">
+      <!-- Cards will be dynamically generated -->
+    </div>
+  </section>
+
+  <footer>
+    © 2025 ConnectUp — Explore, Connect, and Grow
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
